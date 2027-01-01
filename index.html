@@ -7,10 +7,12 @@
 <meta property="og:title" content="Marvell Julio Chai"><meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236c4fd0'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif'>MJ</text></svg>">
 <link rel="stylesheet" href="css/style.css">
 <script>try{var t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
 </head>
 <body>
+<div id="progress" aria-hidden="true"></div>
 <header class="nav"><div class="wrap">
 <a class="logo" href="#home">Marvell Julio</a>
 <nav id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
@@ -30,6 +32,15 @@
 <h2>About me</h2>
 <div class="prose"><p>I’m a Computer Science student at Bina Nusantara University with an interest in programming, software and new technology.</p>
 <p>My current focus is learning C and getting better at building for the web. I’m still early in the journey, and I like learning by making things that actually run. Away from coursework, you’ll often find me playing video games.</p></div>
+</section>
+
+<section id="terminal" class="wrap split">
+<div><h2>Ask my terminal</h2><p class="muted">Type a command or tap one to get to know me.</p></div>
+<div class="term">
+<div id="out" role="log" aria-live="polite"><p>Welcome! Type "help" to start.</p></div>
+<form id="cli"><label for="cmd">marvell@binus:~$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40"></form>
+<div class="chips"><button>about</button><button>skills</button><button>projects</button><button>hobbies</button><button>theme</button><button>clear</button></div>
+</div>
 </section>
 
 <section id="skills" class="wrap split">
@@ -71,7 +82,7 @@
 
 <section id="contact" class="wrap contact">
 <h2>Let’s connect</h2><p>Want to collaborate, share advice or just say hi? My inbox is open.</p>
-<a class="btn solid" href="mailto:marvell6708@gmail.com">Email me</a>
+<div class="actions"><a class="btn solid" href="mailto:marvell6708@gmail.com">Email me</a><button class="btn" id="copy" type="button">Copy email</button></div>
 <p><a href="mailto:marvell6708@gmail.com">marvell6708@gmail.com</a></p>
 <p class="social"><a href="https://www.instagram.com/marvllc_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/marvell-julio-chai-a67863435" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/marvell67" target="_blank" rel="noopener">GitHub</a></p>
 </section>

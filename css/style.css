@@ -55,3 +55,21 @@ section{padding:60px 0}
 nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:14px;padding:20px;background:var(--bg);border-bottom:1px solid var(--line)}
 nav.open{display:flex}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+/* upgrade */
+#progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:10}
+.term{background:#17151f;color:#e9e6f5;border-radius:16px;padding:22px;font:.9rem/1.7 ui-monospace,Consolas,monospace;border:1px solid var(--line);min-width:0}
+#out{height:220px;overflow-y:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+#out .me{color:#b4a1ff}
+#cli{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid #35314a;padding-top:12px}
+#cli label{color:#8fd6a8}
+#cmd{flex:1;min-width:140px;background:none;border:0;color:inherit;font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips button{font:inherit;color:inherit;background:#262235;border:1px solid #3d3857;border-radius:8px;padding:4px 12px;cursor:pointer}
+.chips button:hover{border-color:#b4a1ff}
+button.btn{font:600 1rem inherit;font-family:inherit;background:none;color:inherit;cursor:pointer}
+.contact .actions{justify-content:center;margin:24px 0 12px}.contact .actions .btn{margin:0}
+.skills li{transition:transform .2s,border-color .2s}.skills li:hover{transform:translateY(-3px);border-color:var(--accent)}
+.hero>*{animation:rise .7s ease both}.hero>figure{animation-delay:.15s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media(prefers-reduced-motion:reduce){.hero>*{animation:none}}

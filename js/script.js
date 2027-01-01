@@ -12,3 +12,42 @@ const io = new IntersectionObserver((entries) => entries.forEach((e) => {
 }), { rootMargin: '-40% 0px -55% 0px' });
 document.querySelectorAll('section[id]').forEach((s) => io.observe(s));
 $('#year').textContent = new Date().getFullYear();
+
+// Terminal
+const out = $('#out'), cmd = $('#cmd');
+const replies = {
+  help: 'Commands: about, skills, projects, hobbies, contact, theme, clear',
+  about: 'Marvell Julio Chai, Computer Science student at BINUS University.',
+  skills: 'C, Python, HTML, CSS, JavaScript',
+  projects: 'MancingYo: a fishing catch log, built in the BNCC TPM program.',
+  hobbies: 'Playing video games and exploring new tech.',
+  contact: 'marvell6708@gmail.com | github.com/marvell67',
+};
+const print = (text, cls = '') => {
+  const p = document.createElement('p');
+  p.textContent = text; p.className = cls; out.append(p); out.scrollTop = out.scrollHeight;
+};
+const run = (raw) => {
+  const c = raw.trim().toLowerCase();
+  if (!c) return;
+  if (c === 'clear') { out.textContent = ''; return; }
+  print('$ ' + c, 'me');
+  if (c === 'theme') { $('#theme').click(); print('Theme switched.'); return; }
+  print(Object.hasOwn(replies, c) ? replies[c] : 'Command not found. Try "help".');
+};
+$('#cli').addEventListener('submit', (e) => { e.preventDefault(); run(cmd.value); cmd.value = ''; });
+document.querySelectorAll('.chips button').forEach((b) => b.addEventListener('click', () => run(b.textContent)));
+
+// Copy email
+$('#copy').addEventListener('click', async (e) => {
+  const button = e.currentTarget;
+  try { await navigator.clipboard.writeText('marvell6708@gmail.com'); button.textContent = 'Email copied'; }
+  catch (err) { button.textContent = 'Copy failed'; }
+  setTimeout(() => (button.textContent = 'Copy email'), 2000);
+});
+
+// Scroll progress
+addEventListener('scroll', () => {
+  const max = root.scrollHeight - innerHeight;
+  $('#progress').style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+}, { passive: true });
