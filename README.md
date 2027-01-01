@@ -8,7 +8,6 @@ Personal portfolio website of Marvell Julio Chai, a Computer Science student at 
 - Light and dark mode (your choice is saved)
 - Interactive terminal: try `help`, `about`, `skills`, `projects`
 - Featured project: [MancingYo](https://marvell67.github.io/TPM_BE_MiniProject1_MarvellJulioChai_Kelompok3/)
-- "Catch the bug" mini game
 - Copy-email button and scroll progress bar
 
 ## Built with
