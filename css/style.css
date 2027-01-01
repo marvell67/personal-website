@@ -224,3 +224,6 @@ h1 { font-size: clamp(2.6rem, 5.6vw, 4.35rem); font-weight: 800; letter-spacing:
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Links inside project details */
+.dialog dd a { text-decoration: underline; font-weight: 600; }

@@ -15,8 +15,8 @@ Then open http://localhost:8000
 | What | Where |
 |---|---|
 | Photo | replace `assets/images/profile.webp` |
-| Project screenshot | replace `assets/images/project-placeholder.svg` and update `src` and `alt` |
-| Project details | the `To be added` fields in `index.html` |
+| Project screenshot | replace `assets/images/mancingyo.webp` and update `src` and `alt` |
+| Project details | the project `<dialog>` in `index.html` |
 | New project | copy the `<article class="project">` and its `<dialog>` |
 | Colors | variables at the top of `css/style.css` |
 
