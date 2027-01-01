@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e7e3f8"/>
+  <rect x="120" y="80" width="560" height="380" rx="18" fill="#fbfaff"/>
+  <g fill="#c9c0f0"><circle cx="150" cy="110" r="7"/><circle cx="174" cy="110" r="7"/><circle cx="198" cy="110" r="7"/></g>
+  <path d="M120 138h560" stroke="#e7e3f8" stroke-width="3"/>
+  <g fill="#e7e3f8"><rect x="160" y="178" width="220" height="22" rx="8"/><rect x="160" y="214" width="170" height="12" rx="6"/><rect x="430" y="170" width="210" height="110" rx="12"/><rect x="160" y="360" width="145" height="70" rx="12"/><rect x="328" y="360" width="145" height="70" rx="12"/><rect x="496" y="360" width="145" height="70" rx="12"/></g>
+  <text x="400" y="325" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="600" fill="#55487f">Project screenshot coming soon</text>
+</svg>
