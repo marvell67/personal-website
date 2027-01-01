@@ -73,3 +73,18 @@ button.btn{font:600 1rem inherit;font-family:inherit;background:none;color:inher
 .hero>*{animation:rise .7s ease both}.hero>figure{animation-delay:.15s}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}
 @media(prefers-reduced-motion:reduce){.hero>*{animation:none}}
+
+/* terminal filler + game */
+.now-title{margin:28px 0 8px}
+.now li{padding:12px 0;border-top:1px solid var(--line)}
+.now b{display:block}.now span{display:block;color:var(--muted);font-size:.85rem;line-height:1.5}
+.bar{display:flex;align-items:center;gap:7px;margin-bottom:14px;color:#8d89a6;font-size:.75rem}
+.bar i{width:11px;height:11px;border-radius:50%;background:#ff6b6b}.bar i:nth-child(2){background:#ffc857}.bar i:nth-child(3){background:#5fd38a}
+.bar span{margin-left:8px}
+#out{height:290px}
+.hud{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+#field{position:relative;height:280px;border:1px solid var(--line);border-radius:16px;background:radial-gradient(var(--line) 1px,transparent 1px) 0 0/20px 20px,var(--card);overflow:hidden}
+#bug{position:absolute;width:48px;height:48px;font-size:30px;background:none;border:0;cursor:pointer}
+#start{position:absolute;left:50%;top:50%;translate:-50% -50%;white-space:nowrap}
+button.btn.solid{background:var(--ink);color:var(--bg)}
+[hidden]{display:none!important}

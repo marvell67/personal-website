@@ -51,3 +51,28 @@ addEventListener('scroll', () => {
   const max = root.scrollHeight - innerHeight;
   $('#progress').style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
 }, { passive: true });
+
+// Catch the bug
+const bug = $('#bug'), startBtn = $('#start'), field = $('#field');
+let score = 0, best = 0, timer;
+try { best = Number(localStorage.getItem('best')) || 0; } catch (e) {}
+$('#best').textContent = best;
+const moveBug = () => {
+  bug.style.left = Math.random() * (field.clientWidth - 48) + 'px';
+  bug.style.top = Math.random() * (field.clientHeight - 48) + 'px';
+};
+const endGame = () => {
+  clearInterval(timer);
+  bug.hidden = true; startBtn.hidden = false; startBtn.textContent = 'Play again';
+  if (score > best) {
+    best = score; $('#best').textContent = best;
+    try { localStorage.setItem('best', best); } catch (e) {}
+  }
+};
+startBtn.addEventListener('click', () => {
+  let time = 20; score = 0;
+  $('#score').textContent = score; $('#time').textContent = time;
+  startBtn.hidden = true; bug.hidden = false; moveBug();
+  timer = setInterval(() => { $('#time').textContent = --time; if (time <= 0) endGame(); }, 1000);
+});
+bug.addEventListener('click', () => { $('#score').textContent = ++score; moveBug(); });

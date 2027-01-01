@@ -4,7 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Marvell Julio Chai | Computer Science Student</title>
 <meta name="description" content="Portfolio of Marvell Julio Chai, a Computer Science student at BINUS University exploring C, Python and web development.">
-<meta property="og:title" content="Marvell Julio Chai"><meta property="og:type" content="website">
+<meta property="og:url" content="https://marvell67.github.io/personal-website/"><meta property="og:image" content="https://marvell67.github.io/personal-website/assets/images/profile.jpg">
+<meta property="og:description" content="Computer Science student at BINUS University."><meta property="og:title" content="Marvell Julio Chai"><meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236c4fd0'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif'>MJ</text></svg>">
@@ -35,9 +36,15 @@
 </section>
 
 <section id="terminal" class="wrap split">
-<div><h2>Ask my terminal</h2><p class="muted">Type a command or tap one to get to know me.</p></div>
+<div><h2>Ask my terminal</h2><p class="muted">Type a command or tap one to get to know me.</p>
+<h3 class="now-title">Right now I’m</h3>
+<ul class="now"><li><b>Learning C</b><span>Logic, fundamentals and practice problems</span></li><li><b>Building for the web</b><span>HTML, CSS and JavaScript</span></li><li><b>Exploring Python</b><span>Getting comfortable with another language</span></li></ul></div>
 <div class="term">
-<div id="out" role="log" aria-live="polite"><p>Welcome! Type "help" to start.</p></div>
+<div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>marvell — portfolio</span></div>
+<div id="out" role="log" aria-live="polite"><p class="me">$ whoami</p><p>Marvell Julio Chai</p><p class="me">$ cat profile.txt</p><p>School   : BINUS University
+Major    : Computer Science
+Focus    : C and web development
+Hobbies  : video games, new tech</p><p>Type "help" to see more commands.</p></div>
 <form id="cli"><label for="cmd">marvell@binus:~$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40"></form>
 <div class="chips"><button>about</button><button>skills</button><button>projects</button><button>hobbies</button><button>theme</button><button>clear</button></div>
 </div>
@@ -78,7 +85,9 @@
 </ol>
 </section>
 
-<section class="wrap split"><h2>Beyond coding</h2><p class="prose">I enjoy playing video games and exploring new technology. Both keep me curious about how things work.</p></section>
+<section id="play" class="wrap split"><div><h2>Beyond coding</h2><p class="muted">I enjoy playing video games and exploring new technology. Here’s a tiny game: catch as many bugs as you can in 20 seconds.</p></div>
+<div class="game"><p class="hud"><span>Score: <b id="score">0</b></span><span>Time: <b id="time">20</b>s</span><span>Best: <b id="best">0</b></span></p>
+<div id="field"><button id="bug" type="button" aria-label="Catch the bug" hidden>🐞</button><button id="start" class="btn solid" type="button">Start game</button></div></div></section>
 
 <section id="contact" class="wrap contact">
 <h2>Let’s connect</h2><p>Want to collaborate, share advice or just say hi? My inbox is open.</p>
