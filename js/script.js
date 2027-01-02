@@ -16,11 +16,11 @@ $('#year').textContent = new Date().getFullYear();
 // Terminal
 const out = $('#out'), cmd = $('#cmd');
 const replies = {
-  help: 'Commands: about, skills, projects, hobbies, contact, theme, clear',
+  help: 'Commands: about, skills, projects, contact, theme, clear',
   about: 'Marvell Julio Chai, Computer Science student at BINUS University.',
   skills: 'C, Python, HTML, CSS, JavaScript',
   projects: 'MancingYo: a fishing catch log, built in the BNCC TPM program.',
-  hobbies: 'Playing video games and exploring new tech.',
+  hobbies: 'Exploring new tech, plus the occasional video game.',
   contact: 'marvell6708@gmail.com | github.com/marvell67',
 };
 const print = (text, cls = '') => {

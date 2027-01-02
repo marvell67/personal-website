@@ -87,7 +87,7 @@ button.btn{font:600 1rem inherit;font-family:inherit;background:none;color:inher
 /* decoration */
 section{padding:64px 0}
 section:not(.hero){box-shadow:0 0 0 100vmax transparent;clip-path:inset(0 -100vmax)}
-#about,#terminal,#projects,.contact{background:color-mix(in srgb,var(--wash) 38%,var(--bg));box-shadow:0 0 0 100vmax color-mix(in srgb,var(--wash) 38%,var(--bg))!important}
+#projects,#terminal,#journey,.contact{background:color-mix(in srgb,var(--wash) 38%,var(--bg));box-shadow:0 0 0 100vmax color-mix(in srgb,var(--wash) 38%,var(--bg))!important}
 h2[data-deco]::after,#terminal .now-title::before{content:attr(data-deco)}
 h2[data-deco]::after{display:block;margin-top:12px;font:800 6rem/1 ui-monospace,monospace;color:var(--accent);opacity:.16}
 h2[data-deco]::before{content:"";display:block;width:44px;height:5px;border-radius:3px;background:var(--accent);margin-bottom:14px}
@@ -105,3 +105,8 @@ h2[data-deco]::before{content:"";display:block;width:44px;height:5px;border-radi
 @media(max-width:820px){h2[data-deco]::after{display:none}.c1{left:-8px}.c2{right:-8px}}
 @media(prefers-reduced-motion:reduce){.chip{animation:none}}
 .aside{margin-top:20px;font-size:.9rem}
+
+.eyebrow{color:var(--accent);font-weight:700;font-size:.9rem}
+#projects h2{font-size:2.3rem}
+.project{box-shadow:0 24px 50px #3b2a7a1f;align-items:center}
+.points{margin:16px 0}.points li::before{content:"✓";color:var(--accent);font-weight:800;margin-right:10px}
