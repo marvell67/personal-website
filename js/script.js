@@ -52,3 +52,15 @@ addEventListener('scroll', () => {
   $('#progress').style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
 }, { passive: true });
 
+
+// Scroll reveal
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const reveal = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('shown'); reveal.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('section:not(.hero) > *').forEach((el, i) => {
+    el.classList.add('reveal');
+    el.style.transitionDelay = (i % 2) * 0.12 + 's';
+    reveal.observe(el);
+  });
+}
