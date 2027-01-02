@@ -104,3 +104,4 @@ h2[data-deco]::before{content:"";display:block;width:44px;height:5px;border-radi
 .tiles span{font-size:2rem}
 @media(max-width:820px){h2[data-deco]::after{display:none}.c1{left:-8px}.c2{right:-8px}}
 @media(prefers-reduced-motion:reduce){.chip{animation:none}}
+.aside{margin-top:20px;font-size:.9rem}
