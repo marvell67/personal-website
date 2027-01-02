@@ -87,7 +87,7 @@ button.btn{font:600 1rem inherit;font-family:inherit;background:none;color:inher
 /* decoration */
 section{padding:64px 0}
 section:not(.hero){box-shadow:0 0 0 100vmax transparent;clip-path:inset(0 -100vmax)}
-#projects,#terminal,#journey,.contact{background:color-mix(in srgb,var(--wash) 38%,var(--bg));box-shadow:0 0 0 100vmax color-mix(in srgb,var(--wash) 38%,var(--bg))!important}
+#about,#projects,#terminal,.contact{background:color-mix(in srgb,var(--wash) 38%,var(--bg));box-shadow:0 0 0 100vmax color-mix(in srgb,var(--wash) 38%,var(--bg))!important}
 h2[data-deco]::after,#terminal .now-title::before{content:attr(data-deco)}
 h2[data-deco]::after{display:block;margin-top:12px;font:800 6rem/1 ui-monospace,monospace;color:var(--accent);opacity:.16}
 h2[data-deco]::before{content:"";display:block;width:44px;height:5px;border-radius:3px;background:var(--accent);margin-bottom:14px}
