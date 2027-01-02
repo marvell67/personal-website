@@ -127,3 +127,4 @@ body{background-image:radial-gradient(60rem 40rem at 90% 0,color-mix(in srgb,#a7
 .photo::before,:root[data-theme=dark] .photo::before{inset:18px -18px -18px 18px;background:none;border:2px solid var(--accent);border-radius:24px;box-shadow:none;opacity:.5}
 .photo img{border-radius:24px;box-shadow:0 24px 50px #0003}
 :root[data-theme=dark] .photo img{filter:brightness(.92)}
+.logo{display:flex;align-items:center;gap:10px;white-space:nowrap}@media(max-width:380px){.logo{font-size:.9rem}}
